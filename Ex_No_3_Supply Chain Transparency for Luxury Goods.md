@@ -1,3 +1,5 @@
+# Ex_No_3_Supply Chain Transparency for Luxury Goods
+
 # Aim:
 To develop a smart contract that tracks the supply chain of luxury goods, ensuring authenticity.
 # Algorithm:
@@ -57,12 +59,15 @@ Ownership is transferred at every checkpoint.
 
 Buyers can check the authenticity before purchasing.
 
+# Output
+<img width="1917" height="1078" alt="Screenshot 2026-11-23 142534" src="https://github.com/user-attachments/assets/f796f1dd-2b60-4dfd-9507-9be2dde83593" />
+<img width="1917" height="1078" alt="Screenshot 2026-11-23 142547" src="https://github.com/user-attachments/assets/3266d6a6-b7d8-45bb-8ab8-66becba32425" />
+
 
 # High-Level Overview:
 Helps prevent counterfeit luxury goods.
 
-
 Teaches real-world supply chain use cases.
 
 # RESULT : 
-
+Hence we implemented code for a smart contract that tracks the supply chain of luxury goods, ensuring authenticity.
